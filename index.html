@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Сорокин потолки · натяжные потолки в Ростов-на-Дону</title>
+<title>Сорокин потолки · натяжные потолки в Ростове-на-Дону</title>
 <meta name="description" content="Натяжные потолки в Ростове-на-Дону: от замера до монтажа. Рейтинг 5,0 и 19 отзывов на 2ГИС. Сорокин потолки.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Сорокин потолки">
-<meta property="og:title" content="Сорокин потолки · натяжные потолки в Ростов-на-Дону">
+<meta property="og:title" content="Сорокин потолки · натяжные потолки в Ростове-на-Дону">
 <meta property="og:description" content="Натяжные потолки в Ростове-на-Дону: от замера до монтажа. Рейтинг 5,0 и 19 отзывов на 2ГИС. Сорокин потолки.">
 <meta property="og:url" content="https://Ryauzoff.github.io/2gis-rostov-70000001074657157-demo/">
 <meta property="og:image" content="https://Ryauzoff.github.io/2gis-rostov-70000001074657157-demo/assets/og.jpg">
@@ -385,16 +385,9 @@
   }
 </style>
 <style id="fix-cinema">
-/* Патч-слой для каркаса «Кино» (vibe-sait, templates/<ниша>).
-   Ставится после стилей сайта и лечит повторяющиеся дефекты каркаса:
-   1) масштаб типографики и отступов (иначе на 100% всё крупно и рыхло);
-   2) шапка: фон, блюр и линия сразу, а не только после прокрутки;
-   3) первый экран: текст ставится от шапки вниз, не уезжает под неё и не прыгает;
-   4) финал: блок ровно в экран, подвал виден без уменьшения масштаба;
-   5) отзывы: все цитаты одного кегля (первая карточка просто шире).
-   Ничего не перекрашивает: цвета и шрифты остаются сайта. */
 
-/* ---- 1. общий масштаб ---------------------------------------------------- */
+
+
 .v-page {
   --v-t-xs:   clamp(.72rem, .70rem + .12vw, .78rem);
   --v-t-sm:   clamp(.82rem, .80rem + .15vw, .90rem);
@@ -411,7 +404,7 @@
 .v-page .v-display--md { font-size: clamp(1.10rem, .90rem + 0.95vw, 1.50rem); line-height: 1.2; }
 .v-page .v-btn { font-size: .92rem; }
 
-/* ---- 2. шапка одинаковая до и после прокрутки --------------------------- */
+
 .bar, .bar.is-scrolled {
   background: color-mix(in oklab, var(--v-canvas) 90%, transparent);
   -webkit-backdrop-filter: blur(14px);
@@ -423,7 +416,7 @@
 .bar__tel { font-size: .95rem; }
 .bar .v-btn { min-height: 42px; padding: 0 1.1em; font-size: .95rem; }
 
-/* ---- 3. первый экран ---------------------------------------------------- */
+
 .v-page .hero__copy { top: clamp(4.6rem, 22vh, 15rem); bottom: auto; max-width: min(46rem, 56vw); }
 .hero__copy .v-display { font-size: clamp(1.45rem, 1rem + 1.65vw, 2.40rem); }
 .hero__copy .v-lede { font-size: clamp(.95rem, .9rem + .3vw, 1.1rem); max-width: 42ch; margin-top: var(--v-4); }
@@ -436,7 +429,7 @@
   .v-page .hero__copy { top: 4.4rem; }
 }
 
-/* ---- 4. финал и подвал -------------------------------------------------- */
+
 .v-page .close {
   height: 100svh;
   min-height: 0;
@@ -452,10 +445,10 @@
   .v-page .close__inner { padding-bottom: var(--v-3); }
 }
 
-/* ---- 5. отзывы: одинаковый кегль --------------------------------------- */
+
 .reviews__text, .reviews__item--big .reviews__text { font-size: var(--v-t-base); line-height: 1.55; }
 
-/* ---- 6. телефон --------------------------------------------------------- */
+
 @media (max-width: 860px) {
   .v-page { --v-section: clamp(1.8rem, 5vw, 2.4rem); }
   .v-page .hero__copy { top: 4.6rem; }
